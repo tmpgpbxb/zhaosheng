@@ -1,0 +1,2463 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#fafbff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111318" media="(prefers-color-scheme: dark)">
+<title>2027招生简章 · 狗屁补习班官网</title>
+<meta name="description" content="2027 秋季“渡劫”招生简章：君兰中学周边 1 亿+ 家长的“无奈之选”。纯属虚构的恶搞招生页面，请勿当真。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet" />
+<script>document.documentElement.classList.add('js');</script>
+<style>
+/* ============================================================
+   狗屁补习班 · 招生网站 — Material 3
+   与「狗屁数学 · 网页版」共用同一套设计 token 与组件语言
+   Tokens → Base → Top bar → Hero → Buttons → Chips → Sections
+   → Cards → Stepper → FAQ → Partner → Footer → FAB → Snackbar
+   → Dialog → Reveal → Responsive → Motion → Christmas
+   ============================================================ */
+
+/* ---------- 1. Tokens: light scheme ---------- */
+:root {
+  color-scheme: light dark;
+
+  --primary: #005fb8;
+  --on-primary: #ffffff;
+  --primary-container: #d8e2ff;
+  --on-primary-container: #001b3b;
+  --secondary: #545f71;
+  --on-secondary: #ffffff;
+  --secondary-container: #d8e2f7;
+  --on-secondary-container: #111c2c;
+  --tertiary: #6b5778;
+  --on-tertiary: #ffffff;
+  --tertiary-container: #f3daff;
+  --on-tertiary-container: #251431;
+  --error: #ba1a1a;
+  --on-error: #ffffff;
+  --error-container: #ffdad6;
+  --on-error-container: #410002;
+  --success: #2e7d32;
+  --on-success: #ffffff;
+  --success-container: #d7f5d9;
+
+  --surface: #fafbff;
+  --surface-2: #eef2f9;
+  --surface-3: #e5eaf4;
+  --on-surface: #1a1c20;
+  --on-surface-variant: #43474e;
+  --outline: #73777f;
+  --outline-variant: #c3c7cf;
+  --inverse-surface: #2f3033;
+  --inverse-on-surface: #f1f0f4;
+  --inverse-primary: #adc6ff;
+
+  --card-bg: #ffffff;
+  --panel-bg: #eef2f9;
+  --brand-logo-bg: #005fb8;
+
+  --shadow: 0 1px 2px rgba(16, 24, 40, .08), 0 2px 8px rgba(16, 24, 40, .06);
+  --shadow-2: 0 2px 4px rgba(16, 24, 40, .06), 0 6px 14px -4px rgba(16, 24, 40, .12);
+  --shadow-3: 0 8px 20px -6px rgba(16, 24, 40, .18), 0 2px 6px rgba(16, 24, 40, .08);
+  --shadow-4: 0 18px 40px -12px rgba(16, 24, 40, .26), 0 4px 12px rgba(16, 24, 40, .08);
+
+  --radius-s: 10px;
+  --radius-m: 14px;
+  --radius-l: 20px;
+  --radius-xl: 28px;
+  --radius-full: 9999px;
+
+  --font: "Roboto", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+
+  --content-max: 1120px;
+  --gutter: clamp(16px, 4vw, 32px);
+  --section-y: clamp(34px, 4vw, 46px);
+  --app-bar-h: 64px;
+
+  --nav-bg: rgba(250, 251, 255, .86);
+  --nav-bg-scrolled: rgba(238, 242, 249, .94);
+
+  --hero-band:
+    radial-gradient(70% 85% at 100% 0%, rgba(107, 87, 120, .14) 0%, transparent 62%),
+    radial-gradient(55% 70% at 0% 100%, rgba(0, 95, 184, .18) 0%, transparent 64%),
+    linear-gradient(180deg, #e7eeff 0%, var(--primary-container) 100%);
+  --hero-fg: var(--on-primary-container);
+  --hero-accent: var(--error);
+  --hero-chip-bg: rgba(255, 255, 255, .72);
+  --hero-chip-border: rgba(0, 27, 59, .14);
+}
+
+/* ---------- 2. Tokens: dark scheme ---------- */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --primary: #aac7ff;
+    --on-primary: #002f65;
+    --primary-container: #00458d;
+    --on-primary-container: #d8e2ff;
+    --secondary: #bfc7d9;
+    --on-secondary: #293141;
+    --secondary-container: #3e4757;
+    --on-secondary-container: #d8e2f7;
+    --tertiary: #d8bce6;
+    --on-tertiary: #3a2945;
+    --tertiary-container: #52425f;
+    --on-tertiary-container: #f3daff;
+    --error: #ffb4ab;
+    --on-error: #690005;
+    --error-container: #5c1a17;
+    --on-error-container: #ffdad6;
+    --success: #8fd694;
+    --on-success: #0b2e12;
+    --success-container: #1e4d22;
+
+    --surface: #111318;
+    --surface-2: #1a1d23;
+    --surface-3: #23272f;
+    --on-surface: #e3e2e6;
+    --on-surface-variant: #c3c7cf;
+    --outline: #8d9199;
+    --outline-variant: #3a3f47;
+    --inverse-surface: #e2e2e9;
+    --inverse-on-surface: #2f3033;
+    --inverse-primary: #005fb8;
+
+    --card-bg: #23272f;
+    --panel-bg: #1a1d23;
+    --brand-logo-bg: #00458d;
+
+    --shadow: 0 1px 2px rgba(0, 0, 0, .40), 0 2px 10px rgba(0, 0, 0, .35);
+    --shadow-2: 0 2px 6px rgba(0, 0, 0, .45), 0 8px 18px -6px rgba(0, 0, 0, .55);
+    --shadow-3: 0 10px 24px -8px rgba(0, 0, 0, .65), 0 2px 8px rgba(0, 0, 0, .45);
+    --shadow-4: 0 22px 48px -14px rgba(0, 0, 0, .75), 0 6px 14px rgba(0, 0, 0, .50);
+
+    --nav-bg: rgba(17, 19, 24, .86);
+    --nav-bg-scrolled: rgba(26, 29, 35, .94);
+
+    --hero-band:
+      radial-gradient(70% 85% at 100% 0%, rgba(216, 188, 230, .14) 0%, transparent 62%),
+      radial-gradient(55% 70% at 0% 100%, rgba(170, 199, 255, .20) 0%, transparent 64%),
+      linear-gradient(180deg, #0b2a52 0%, #00458d 100%);
+    --hero-chip-bg: rgba(216, 226, 255, .14);
+    --hero-chip-border: rgba(216, 226, 255, .28);
+  }
+}
+
+/* ---------- 3. Base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+* { margin: 0; padding: 0; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--app-bar-h) + 18px);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font);
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--on-surface);
+  background: var(--surface);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+body.no-scroll { overflow: hidden; }
+
+::selection { background: var(--primary); color: var(--on-primary); }
+
+h1, h2, h3, h4 { font-weight: 500; line-height: 1.25; letter-spacing: -0.005em; }
+p { line-height: 1.75; text-wrap: pretty; }
+a { color: inherit; }
+img, svg { display: block; max-width: 100%; }
+button { font: inherit; color: inherit; }
+ul, ol { list-style: none; }
+
+:focus-visible { outline: 3px solid var(--primary); outline-offset: 2px; border-radius: 8px; }
+
+.material-symbols-rounded {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  font-size: 20px;
+  line-height: 1;
+  vertical-align: middle;
+  user-select: none;
+  flex-shrink: 0;
+}
+
+.wrap { width: 100%; max-width: var(--content-max); margin: 0 auto; padding: 0 var(--gutter); }
+.hidden { display: none !important; }
+
+/* ---------- 4. Top app bar ---------- */
+.top-app-bar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--nav-bg);
+  -webkit-backdrop-filter: blur(16px) saturate(160%);
+  backdrop-filter: blur(16px) saturate(160%);
+  border-bottom: 1px solid transparent;
+  transition: background-color .28s linear, box-shadow .28s linear, border-color .28s linear;
+}
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .top-app-bar { background: var(--surface); }
+}
+
+.top-app-bar.scrolled {
+  background: var(--nav-bg-scrolled);
+  border-bottom-color: var(--outline-variant);
+  box-shadow: var(--shadow);
+}
+
+.nav-inner { display: flex; align-items: center; gap: 10px; height: var(--app-bar-h); }
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex: 0 0 auto;
+  min-width: 0;
+  padding: 4px 6px 4px 0;
+  border-radius: 12px;
+  text-decoration: none;
+  color: var(--on-surface);
+}
+
+.brand-logo {
+  position: relative;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 auto;
+  border-radius: 10px;
+  background: var(--brand-logo-bg) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M32 17 53 26.5 32 36 11 26.5Z' fill='%23fff'/%3E%3Cpath d='M20 31.5v8.5c0 4 5.4 7 12 7s12-3 12-7v-8.5' fill='none' stroke='%23fff' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E") center / 76% no-repeat;
+  box-shadow: 0 2px 6px -2px rgba(0, 27, 59, .35);
+}
+
+.brand-name { font-size: 1.1rem; font-weight: 700; letter-spacing: .02em; white-space: nowrap; }
+
+.brand-tag {
+  font-size: .68rem;
+  font-weight: 600;
+  line-height: 1.5;
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+  background: var(--primary-container);
+  color: var(--on-primary-container);
+  white-space: nowrap;
+}
+
+.nav-links { display: flex; align-items: center; gap: 2px; margin-left: auto; }
+
+.nav-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 9px 12px;
+  border-radius: var(--radius-full);
+  font-size: .86rem;
+  font-weight: 500;
+  color: var(--on-surface-variant);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color .16s linear, color .16s linear;
+}
+
+.nav-links a .material-symbols-rounded { font-size: 18px; opacity: .85; }
+.nav-links a:hover { background: var(--surface-2); color: var(--on-surface); }
+
+.nav-links a.active {
+  background: var(--primary-container);
+  color: var(--on-primary-container);
+}
+
+.nav-links a.active .material-symbols-rounded {
+  opacity: 1;
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.nav-sep { width: 1px; height: 20px; background: var(--outline-variant); margin: 0 4px; flex: 0 0 auto; }
+
+.nav-cta {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 38px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--primary);
+  color: var(--on-primary);
+  font-size: .82rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  box-shadow: var(--shadow);
+  transition: background-color .16s linear, box-shadow .16s linear, transform .1s linear;
+}
+
+.nav-cta:hover { filter: brightness(1.06); box-shadow: var(--shadow-2); }
+.nav-cta:active { transform: scale(.97); }
+.nav-cta .material-symbols-rounded { font-size: 18px; }
+
+.menu-btn {
+  display: none;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--on-surface);
+  cursor: pointer;
+}
+
+.menu-btn:hover { background: var(--surface-2); }
+.menu-btn .material-symbols-rounded { font-size: 24px; }
+
+.scroll-progress {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 3px;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.scroll-progress > span {
+  display: block;
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(90deg, var(--primary), var(--tertiary));
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  transition: transform 80ms linear;
+  border-radius: 0 2px 2px 0;
+}
+
+/* ---------- 5. Disclaimer banner ---------- */
+.disclaimer-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px var(--gutter);
+  background: var(--error-container);
+  color: var(--on-error-container);
+  font-size: .8125rem;
+  font-weight: 500;
+  line-height: 1.6;
+  text-align: center;
+}
+
+.disclaimer-banner .material-symbols-rounded { font-size: 20px; font-variation-settings: 'FILL' 1; }
+.disclaimer-banner strong { font-weight: 700; }
+
+/* ---------- 6. Hero ---------- */
+.hero-wrap { padding-top: clamp(16px, 2.4vw, 24px); }
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 24px;
+  padding: clamp(28px, 4.6vw, 52px);
+  border-radius: 30px;
+  background: var(--hero-band);
+  color: var(--hero-fg);
+}
+
+.hero-copy { position: relative; z-index: 1; max-width: 680px; }
+
+.hero h1 {
+  font-size: clamp(1.85rem, 1.2rem + 2.8vw, 3rem);
+  font-weight: 700;
+  line-height: 1.16;
+  letter-spacing: -0.02em;
+  margin-bottom: 14px;
+  color: var(--hero-fg);
+  text-wrap: balance;
+}
+
+.hero h1 .title-part { display: inline-block; white-space: nowrap; }
+.hero h1 .accent { color: var(--hero-accent); white-space: nowrap; }
+
+.hero p {
+  color: var(--hero-fg);
+  opacity: .86;
+  font-size: clamp(1rem, .96rem + .28vw, 1.125rem);
+  line-height: 1.8;
+  margin-bottom: 24px;
+  max-width: 36em;
+}
+
+.cta-group { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+
+.hero-art {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: clamp(150px, 18vw, 210px);
+  height: clamp(150px, 18vw, 210px);
+  flex: 0 0 auto;
+}
+
+.hero-art::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, rgba(255, 255, 255, .55), rgba(255, 255, 255, .08) 64%, transparent 76%);
+  border: 1px solid rgba(255, 255, 255, .35);
+}
+
+.hero-art .material-symbols-rounded {
+  position: relative;
+  font-size: clamp(96px, 12vw, 132px);
+  color: var(--hero-fg);
+  opacity: .36;
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 48;
+}
+
+/* apply status badge — hidden until the visitor applies */
+.apply-status-badge {
+  display: none;
+  align-items: center;
+  gap: 9px;
+  margin-top: 16px;
+  padding: 8px 16px;
+  border-radius: var(--radius-full);
+  background: var(--success-container);
+  color: var(--success);
+  border: 1px solid color-mix(in srgb, var(--success) 35%, transparent);
+  font-size: .85rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.apply-status-badge.show {
+  display: inline-flex;
+  animation: badgeIn .28s cubic-bezier(.2, 0, 0, 1) both;
+}
+
+@keyframes badgeIn {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: none; }
+}
+
+.apply-status-badge .status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: currentColor;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: .4; transform: scale(.85); }
+}
+
+.hero .chip-group { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+
+/* ---------- 7. Buttons ---------- */
+.btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 10px 20px;
+  border: 0;
+  border-radius: var(--radius-full);
+  font-family: inherit;
+  font-size: .92rem;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: .01em;
+  text-decoration: none;
+  cursor: pointer;
+  overflow: hidden;
+  isolation: isolate;
+  -webkit-tap-highlight-color: transparent;
+  transition: background-color .16s linear, border-color .16s linear, color .16s linear,
+              box-shadow .16s linear, transform .12s ease;
+}
+
+.btn .material-symbols-rounded { position: relative; z-index: 1; font-size: 19px; }
+.btn:active { transform: scale(.98); }
+
+.btn-filled { background: var(--primary); color: var(--on-primary); box-shadow: var(--shadow); }
+.btn-filled:hover { box-shadow: var(--shadow-2); filter: brightness(1.05); }
+
+.btn-tonal { background: var(--secondary-container); color: var(--on-secondary-container); }
+.btn-tonal:hover { box-shadow: var(--shadow); filter: brightness(.97); }
+
+.btn-outlined { background: transparent; color: var(--primary); border: 1px solid var(--outline); }
+.btn-outlined:hover { background: var(--surface-2); border-color: var(--primary); }
+
+.btn-text { background: transparent; color: var(--primary); min-height: 40px; padding: 8px 14px; }
+.btn-text:hover { background: var(--surface-2); }
+
+.btn:disabled {
+  background: var(--surface-3);
+  color: var(--on-surface-variant);
+  border-color: transparent;
+  box-shadow: none;
+  filter: none;
+  cursor: not-allowed;
+}
+
+.btn-filled.applied,
+.btn-filled.applied:disabled {
+  background: var(--success);
+  color: var(--on-success);
+  box-shadow: 0 6px 16px -8px rgba(46, 125, 50, .65);
+}
+
+.btn-filled.applied:hover { filter: none; }
+
+.ripple-wave {
+  position: absolute;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: .22;
+  transform: scale(0);
+  animation: ripple 620ms cubic-bezier(.2, 0, 0, 1) forwards;
+  pointer-events: none;
+  z-index: 0;
+}
+
+@keyframes ripple { to { transform: scale(1); opacity: 0; } }
+
+/* ---------- 8. Chips ---------- */
+.md-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border-radius: var(--radius-full);
+  background: var(--surface);
+  border: 1px solid var(--outline-variant);
+  color: var(--on-surface-variant);
+  font-size: .8125rem;
+  font-weight: 500;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.md-chip .material-symbols-rounded { font-size: 17px; color: var(--primary); }
+
+.hero .md-chip {
+  background: var(--hero-chip-bg);
+  border-color: var(--hero-chip-border);
+  color: var(--hero-fg);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+
+.hero .md-chip .material-symbols-rounded { color: var(--primary); }
+
+.hero .md-chip:first-child {
+  background: var(--surface);
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+/* ---------- 9. Section shell ---------- */
+.section { padding: var(--section-y) 0; }
+#targets { padding-top: clamp(36px, 4.8vw, 56px); }
+
+.sec-head { max-width: 720px; margin-bottom: clamp(20px, 2.6vw, 28px); }
+
+.sec-head h2 {
+  font-size: clamp(1.45rem, 1.15rem + 1.1vw, 1.95rem);
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  line-height: 1.3;
+  color: var(--on-surface);
+  text-wrap: balance;
+}
+
+.sec-sub {
+  margin-top: 8px;
+  color: var(--on-surface-variant);
+  font-size: clamp(.9rem, .88rem + .15vw, .98rem);
+  line-height: 1.7;
+  text-wrap: balance;
+}
+
+.panel {
+  background: var(--panel-bg);
+  border-radius: var(--radius-xl);
+  padding: clamp(20px, 3.6vw, 44px);
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: clamp(12px, 1.8vw, 18px);
+}
+
+/* ---------- 10. Cards ---------- */
+.md-card {
+  position: relative;
+  background: var(--card-bg);
+  border: 1px solid var(--outline-variant);
+  border-radius: var(--radius-l);
+  transition: box-shadow .22s cubic-bezier(.2, 0, 0, 1),
+              transform .22s cubic-bezier(.2, 0, 0, 1),
+              border-color .22s linear;
+}
+
+.md-card:hover {
+  border-color: var(--outline);
+  box-shadow: var(--shadow-2);
+  transform: translateY(-2px);
+}
+
+.target-card {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr);
+  column-gap: 14px;
+  align-items: start;
+  padding: 20px;
+}
+
+.target-card .icon-wrap {
+  grid-row: 1 / span 2;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: var(--tertiary-container);
+  color: var(--on-tertiary-container);
+  display: grid;
+  place-items: center;
+  transition: transform .22s cubic-bezier(.2, 0, 0, 1);
+}
+
+.target-card .icon-wrap .material-symbols-rounded {
+  font-size: 26px;
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.target-card h3 {
+  grid-column: 2;
+  margin: 2px 0 5px;
+  font-size: 1.02rem;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--on-surface);
+}
+
+.target-card p {
+  grid-column: 2;
+  color: var(--on-surface-variant);
+  font-size: .875rem;
+  line-height: 1.72;
+}
+
+.target-card:hover .icon-wrap { transform: scale(1.06) rotate(-3deg); }
+
+.process-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 20px;
+}
+
+.process-card .icon-wrap {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: var(--primary-container);
+  color: var(--on-primary-container);
+  display: grid;
+  place-items: center;
+  margin-bottom: 14px;
+  transition: transform .22s cubic-bezier(.2, 0, 0, 1);
+}
+
+.process-card .icon-wrap .material-symbols-rounded {
+  font-size: 26px;
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.process-card h3 {
+  margin: 0 0 6px;
+  font-size: 1.02rem;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--on-surface);
+}
+
+.process-card p { color: var(--on-surface-variant); font-size: .875rem; line-height: 1.72; }
+.process-card:hover .icon-wrap { transform: scale(1.06); }
+
+.agreement-link {
+  color: var(--primary);
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: underline;
+  text-decoration-style: dashed;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  border-radius: 4px;
+  transition: color .16s linear;
+}
+
+.agreement-link:hover { color: var(--error); }
+
+/* ---------- 11. Stepper ---------- */
+.stepper { position: relative; max-width: 860px; padding-left: 64px; }
+
+.stepper::before {
+  content: "";
+  position: absolute;
+  left: 21px;
+  top: 14px;
+  bottom: 28px;
+  width: 2px;
+  border-radius: 2px;
+  background: linear-gradient(180deg, var(--primary) 0%, var(--outline-variant) 100%);
+  opacity: .55;
+}
+
+.step { position: relative; margin-bottom: 14px; }
+.step:last-child { margin-bottom: 0; }
+
+.step-marker {
+  position: absolute;
+  left: -64px;
+  top: 6px;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: var(--on-primary);
+  font-size: 1rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  box-shadow: 0 0 0 5px var(--panel-bg), var(--shadow-2);
+}
+
+.step-content {
+  padding: 18px 22px 20px;
+  border-radius: var(--radius-l);
+  background: var(--card-bg);
+  border: 1px solid var(--outline-variant);
+  transition: border-color .2s linear, box-shadow .22s cubic-bezier(.2, 0, 0, 1);
+}
+
+.step:hover .step-content { border-color: var(--outline); box-shadow: var(--shadow-2); }
+
+.step-content h4 { margin: 0 0 6px; font-size: 1rem; font-weight: 600; line-height: 1.45; color: var(--on-surface); }
+.step-content p { color: var(--on-surface-variant); font-size: .9rem; line-height: 1.74; }
+
+.step-content .tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 12px;
+  padding: 5px 11px;
+  border-radius: var(--radius-full);
+  background: var(--error-container);
+  color: var(--on-error-container);
+  font-size: .74rem;
+  font-weight: 700;
+  letter-spacing: .02em;
+  line-height: 1.4;
+}
+
+.step-content .tag .material-symbols-rounded { font-size: 15px; font-variation-settings: 'FILL' 1; }
+
+.step-content .tag.tag-success { background: var(--success-container); color: var(--success); }
+
+/* ---------- 12. FAQ ---------- */
+.faq-list { display: flex; flex-direction: column; gap: 10px; }
+
+.faq-item {
+  border: 1px solid var(--outline-variant);
+  border-radius: 18px;
+  background: var(--card-bg);
+  overflow: hidden;
+  transition: border-color .16s linear, box-shadow .22s cubic-bezier(.2, 0, 0, 1);
+}
+
+.faq-item[open] { border-color: var(--primary); box-shadow: var(--shadow-2); }
+
+.faq-item summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 16px 20px;
+  font-size: .98rem;
+  font-weight: 600;
+  line-height: 1.55;
+  color: var(--on-surface);
+  cursor: pointer;
+  list-style: none;
+  transition: background-color .16s linear;
+}
+
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary:hover { background: var(--surface-2); }
+
+.faq-icon {
+  font-size: 22px;
+  color: var(--on-surface-variant);
+  flex: 0 0 auto;
+  transition: transform .22s cubic-bezier(.2, 0, 0, 1), color .16s linear;
+}
+
+.faq-item[open] .faq-icon { transform: rotate(180deg); color: var(--primary); }
+
+.faq-item .answer {
+  padding: 14px 20px 18px;
+  border-top: 1px solid var(--outline-variant);
+  color: var(--on-surface-variant);
+  font-size: .9rem;
+  line-height: 1.82;
+}
+
+/* ---------- 13. Partner ---------- */
+.partner-card {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(20px, 3vw, 32px);
+  background: var(--card-bg);
+  border: 1px solid var(--outline-variant);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow);
+}
+
+.partner-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 4px;
+  background: linear-gradient(90deg, #54ca72, #8fd694 38%, var(--primary) 100%);
+}
+
+.partner-head { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+
+.partner-logo-wrap {
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  width: 84px;
+  height: 84px;
+  padding: 8px;
+  border-radius: 20px;
+  background: #ffffff;
+  border: 1px solid var(--outline-variant);
+  box-shadow: var(--shadow);
+}
+
+.partner-logo { width: 100%; height: 100%; object-fit: contain; }
+
+.partner-id { flex: 1 1 200px; min-width: 0; }
+
+.partner-id h3 {
+  margin: 0 0 4px;
+  font-size: clamp(1.08rem, 1rem + .4vw, 1.25rem);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.4;
+  color: var(--on-surface);
+}
+
+.partner-en { font-size: .76rem; font-weight: 500; letter-spacing: .06em; line-height: 1.6; color: var(--on-surface-variant); }
+
+.partner-btn { flex: 0 0 auto; white-space: nowrap; text-decoration: none; }
+
+.partner-desc { margin: 18px 0 14px; color: var(--on-surface-variant); font-size: .93rem; line-height: 1.84; }
+.partner-desc strong { color: var(--on-surface); font-weight: 600; }
+
+.partner-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+
+.partner-tags .md-chip {
+  background: var(--surface-2);
+  border-color: transparent;
+  color: var(--on-surface);
+  font-size: .79rem;
+  padding: 6px 12px;
+}
+
+.partner-tags .md-chip .material-symbols-rounded { font-size: 17px; color: var(--primary); }
+
+.partner-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+
+.partner-gallery figure {
+  margin: 0;
+  background: var(--surface-2);
+  border: 1px solid var(--outline-variant);
+  border-radius: 18px;
+  overflow: hidden;
+  transition: border-color .2s linear, box-shadow .22s cubic-bezier(.2, 0, 0, 1);
+}
+
+.partner-gallery figure:hover { border-color: var(--outline); box-shadow: var(--shadow-2); }
+
+.partner-gallery img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  background: var(--surface-3);
+}
+
+.partner-gallery figcaption { padding: 10px 14px 12px; font-size: .79rem; line-height: 1.6; color: var(--on-surface-variant); }
+
+.partner-note { margin: 14px 0 0; font-size: .78rem; line-height: 1.7; color: var(--on-surface-variant); opacity: .92; }
+
+/* ---------- 14. Footer ---------- */
+.site-footer {
+  background: var(--surface-2);
+  border-top: 1px solid var(--outline-variant);
+  padding: clamp(30px, 4.4vw, 46px) 0 24px;
+  color: var(--on-surface-variant);
+  font-size: .85rem;
+}
+
+.footer-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px 32px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--outline-variant);
+}
+
+.f-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: .005em;
+  color: var(--on-surface);
+}
+
+.f-logo {
+  width: 36px;
+  height: 36px;
+  flex: 0 0 auto;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  background: var(--primary);
+  color: var(--on-primary);
+  font-size: 22px;
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.f-contact { display: flex; flex-direction: column; gap: 4px; }
+.f-contact p { display: flex; align-items: center; gap: 7px; margin: 0; font-size: .85rem; line-height: 1.65; color: var(--on-surface-variant); }
+.f-contact .material-symbols-rounded { font-size: 18px; color: var(--primary); }
+
+.stats { display: flex; align-items: center; justify-content: center; min-height: 40px; margin-top: 20px; }
+.stats > * { max-width: 100%; }
+
+.footer-info {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(20px, 3vw, 40px);
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid var(--outline-variant);
+}
+
+.disclaimer-text { font-size: .79rem; line-height: 1.85; color: var(--on-surface-variant); }
+.disclaimer-text p { margin-bottom: 3px; font-size: inherit; line-height: inherit; }
+.disclaimer-text p:first-child { margin-bottom: 6px; }
+.disclaimer-text strong { color: var(--on-surface); font-weight: 600; }
+
+.footer-related { display: flex; flex-direction: column; gap: 7px; }
+.related-title { margin-bottom: 2px; font-size: .82rem; font-weight: 700; letter-spacing: .03em; color: var(--on-surface); }
+
+.footer-related a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 11px;
+  border-radius: var(--radius-m);
+  background: var(--card-bg);
+  border: 1px solid var(--outline-variant);
+  color: var(--on-surface);
+  font-size: .82rem;
+  font-weight: 500;
+  line-height: 1.5;
+  text-decoration: none;
+  transition: border-color .16s linear, box-shadow .18s linear, color .16s linear;
+}
+
+.footer-related a .material-symbols-rounded { font-size: 18px; color: var(--primary); }
+.footer-related a .related-arrow { margin-left: auto; font-size: 16px; color: var(--on-surface-variant); }
+.footer-related a:hover { border-color: var(--primary); box-shadow: var(--shadow); color: var(--primary); }
+.footer-related a:hover .related-arrow { color: var(--primary); }
+
+.footer-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 20px;
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--outline-variant);
+  font-size: .77rem;
+  line-height: 1.6;
+  color: var(--on-surface-variant);
+}
+
+.copyright { margin: 0; }
+.last-updated { display: inline-flex; align-items: center; gap: 5px; margin: 0; }
+.last-updated .material-symbols-rounded { font-size: 15px; opacity: .85; }
+.last-updated time { font-variant-numeric: tabular-nums; }
+
+/* ---------- 15. Extended FAB ---------- */
+.fab {
+  position: fixed;
+  right: clamp(16px, 3vw, 28px);
+  bottom: clamp(16px, 3vw, 28px);
+  z-index: 90;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 56px;
+  min-width: 56px;
+  padding: 0 20px 0 16px;
+  border: 0;
+  border-radius: 16px;
+  background: var(--primary-container);
+  color: var(--on-primary-container);
+  font-family: inherit;
+  font-size: .9rem;
+  font-weight: 600;
+  letter-spacing: .02em;
+  white-space: nowrap;
+  cursor: pointer;
+  overflow: hidden;
+  isolation: isolate;
+  -webkit-tap-highlight-color: transparent;
+  box-shadow: var(--shadow-3);
+  transition: box-shadow .2s linear, transform .2s cubic-bezier(.2, 0, 0, 1), background-color .2s linear;
+}
+
+.fab .material-symbols-rounded {
+  font-size: 22px;
+  font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+}
+
+.fab:hover { box-shadow: var(--shadow-4); transform: translateY(-2px); }
+.fab:active { transform: scale(.97); }
+
+/* ---------- 16. Snackbar ---------- */
+.md-snackbar {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  z-index: 210;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: min(520px, calc(100vw - 32px));
+  padding: 12px 16px;
+  border-radius: 16px;
+  background: var(--inverse-surface);
+  color: var(--inverse-on-surface);
+  box-shadow: var(--shadow-3);
+  font-size: .875rem;
+  opacity: 0;
+  visibility: hidden;
+  transform: translate(-50%, 24px);
+  transition: opacity .28s linear, transform .28s cubic-bezier(.2, 0, 0, 1), visibility 0s linear .28s;
+}
+
+.md-snackbar.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, 0);
+  transition: opacity .28s linear, transform .28s cubic-bezier(.2, 0, 0, 1), visibility 0s linear 0s;
+}
+
+.md-snackbar .material-symbols-rounded {
+  font-size: 22px;
+  color: var(--inverse-primary);
+  font-variation-settings: 'FILL' 1;
+}
+
+.md-snackbar .snackbar-text { flex: 1; min-width: 0; line-height: 1.45; }
+.snackbar-title { font-weight: 600; margin-bottom: 2px; }
+.snackbar-desc { opacity: .82; }
+
+.md-snackbar .action-btn {
+  flex-shrink: 0;
+  border: 0;
+  background: transparent;
+  color: var(--inverse-primary);
+  font-family: inherit;
+  font-size: .875rem;
+  font-weight: 600;
+  padding: 8px 10px;
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color .16s linear;
+}
+
+.md-snackbar .action-btn:hover { background: rgba(127, 127, 127, .18); }
+
+/* ---------- 17. Dialogs ---------- */
+.md-dialog-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(10, 14, 20, .5);
+  -webkit-backdrop-filter: blur(3px);
+  backdrop-filter: blur(3px);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity .28s linear, visibility 0s linear .28s;
+}
+
+.md-dialog-overlay.show {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity .28s linear, visibility 0s linear 0s;
+}
+
+.md-dialog {
+  display: flex;
+  flex-direction: column;
+  width: min(660px, 100%);
+  max-height: min(86vh, 880px);
+  border: 1px solid var(--outline-variant);
+  border-radius: 28px;
+  background: var(--surface);
+  color: var(--on-surface);
+  box-shadow: var(--shadow-4);
+  overflow: hidden;
+  transform: scale(.95) translateY(10px);
+  opacity: 0;
+  transition: transform .38s cubic-bezier(.2, 0, 0, 1), opacity .28s linear;
+}
+
+.md-dialog-overlay.show .md-dialog { transform: scale(1) translateY(0); opacity: 1; }
+
+.md-dialog-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 14px 14px 22px;
+  border-bottom: 1px solid var(--outline-variant);
+}
+
+.md-dialog-header .dialog-icon {
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: var(--primary-container);
+  color: var(--on-primary-container);
+  font-size: 23px;
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.md-dialog-header h3 {
+  flex: 1;
+  min-width: 0;
+  font-size: clamp(1.08rem, 1rem + .5vw, 1.3rem);
+  font-weight: 700;
+  letter-spacing: -0.005em;
+  line-height: 1.35;
+}
+
+.md-icon-button {
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--on-surface-variant);
+  cursor: pointer;
+  transition: background-color .16s linear;
+}
+
+.md-icon-button:hover { background: var(--surface-2); }
+.md-icon-button .material-symbols-rounded { font-size: 22px; }
+
+.md-dialog-body {
+  flex: 1;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 6px 24px 22px;
+  font-size: .93rem;
+  line-height: 1.85;
+  color: var(--on-surface);
+  scrollbar-width: thin;
+  scrollbar-color: var(--outline-variant) transparent;
+}
+
+.md-dialog-body::-webkit-scrollbar { width: 8px; }
+.md-dialog-body::-webkit-scrollbar-thumb { background: var(--outline-variant); border-radius: 8px; }
+
+.md-dialog-body h4 {
+  margin: 22px 0 10px;
+  padding-bottom: 8px;
+  font-size: .95rem;
+  font-weight: 700;
+  color: var(--primary);
+  border-bottom: 1px solid var(--outline-variant);
+}
+
+.md-dialog-body p { margin-bottom: 10px; text-indent: 2em; }
+
+.md-dialog-body .doc-num {
+  margin: 8px 0 16px;
+  text-align: center;
+  text-indent: 0;
+  font-size: .94rem;
+  font-weight: 600;
+  letter-spacing: .02em;
+  color: var(--on-surface-variant);
+}
+
+.md-dialog-body .article-num { display: inline-block; min-width: 3em; margin-right: 6px; font-weight: 700; color: var(--on-surface); }
+
+.md-dialog-body .seal {
+  margin-top: 24px;
+  padding: 18px;
+  border-radius: 18px;
+  background: var(--surface-2);
+  border: 1px dashed var(--outline);
+}
+
+.md-dialog-body .seal p { margin-bottom: 6px; text-indent: 0; font-size: .86rem; font-weight: 500; }
+
+.md-dialog-body .stamp {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 7px 16px;
+  border-radius: var(--radius-s);
+  background: var(--error);
+  color: var(--on-error);
+  font-size: .85rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  transform: rotate(-4deg);
+  box-shadow: var(--shadow);
+}
+
+.md-dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 10px 16px 16px;
+  border-top: 1px solid var(--outline-variant);
+}
+
+.md-dialog-actions .btn { min-height: 42px; padding: 9px 18px; font-size: .875rem; }
+
+/* confirm dialog */
+.md-dialog.confirm-dialog .md-dialog-header {
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 28px 24px 6px;
+  border-bottom: 0;
+  text-align: center;
+}
+
+.md-dialog.confirm-dialog .confirm-icon {
+  display: grid;
+  place-items: center;
+  width: 68px;
+  height: 68px;
+  margin-bottom: 4px;
+  border-radius: 22px;
+  background: var(--primary-container);
+  color: var(--on-primary-container);
+  font-size: 38px;
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.md-dialog.confirm-dialog .md-dialog-header h3 { font-size: 1.3rem; }
+
+.md-dialog.confirm-dialog .md-dialog-body { padding: 0 24px 20px; text-align: center; }
+.md-dialog.confirm-dialog .md-dialog-body p { margin-bottom: 16px; text-indent: 0; font-size: 1rem; }
+
+.confirm-warning {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 14px;
+  border-radius: var(--radius-m);
+  background: var(--error-container);
+  color: var(--on-error-container);
+  font-size: .85rem;
+  line-height: 1.55;
+  text-align: left;
+}
+
+.confirm-warning .material-symbols-rounded { font-size: 20px; font-variation-settings: 'FILL' 1; flex: 0 0 auto; }
+
+.md-dialog.confirm-dialog .md-dialog-actions { justify-content: center; border-top: 0; padding: 4px 20px 22px; }
+
+/* ---------- 18. Reveal on scroll ---------- */
+.js .reveal {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity .5s cubic-bezier(.2, 0, 0, 1), transform .5s cubic-bezier(.2, 0, 0, 1);
+}
+
+.js .reveal.is-visible { opacity: 1; transform: none; }
+.grid-3 > .reveal:nth-child(2) { transition-delay: 60ms; }
+.grid-3 > .reveal:nth-child(3) { transition-delay: 120ms; }
+
+/* ---------- 19. Responsive ---------- */
+@media (max-width: 1100px) {
+  .menu-btn { display: inline-flex; }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 5;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+    margin: 0;
+    padding: 10px var(--gutter) 14px;
+    background: var(--surface);
+    border-bottom: 1px solid var(--outline-variant);
+    border-radius: 0 0 24px 24px;
+    box-shadow: var(--shadow-3);
+    max-height: calc(100vh - var(--app-bar-h));
+    overflow-y: auto;
+  }
+
+  .nav-links.open { display: flex; animation: menuIn .18s ease; }
+  .nav-links a { width: 100%; justify-content: flex-start; gap: 10px; padding: 12px 14px; border-radius: 14px; font-size: .95rem; }
+  .nav-links a .material-symbols-rounded { font-size: 20px; }
+  .nav-sep { display: none; }
+  .nav-cta { margin-left: auto; }
+}
+
+@keyframes menuIn {
+  from { opacity: 0; transform: translateY(-8px); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (max-width: 860px) {
+  .hero { grid-template-columns: minmax(0, 1fr); }
+  .hero-art { display: none; }
+  .footer-info { grid-template-columns: 1fr; gap: 22px; }
+}
+
+@media (max-width: 760px) {
+  .disclaimer-banner { padding: 8px 16px; font-size: .78rem; gap: 8px; }
+  .disclaimer-banner .material-symbols-rounded { font-size: 18px; }
+  .hero { border-radius: 24px; }
+  .panel { border-radius: 24px; }
+  .section { padding: 34px 0; }
+  #targets { padding-top: 40px; }
+  .stepper { max-width: none; padding-left: 0; }
+  .stepper::before { display: none; }
+  .step { display: flex; align-items: flex-start; gap: 12px; }
+  .step-marker { position: static; flex: 0 0 auto; width: 40px; height: 40px; margin-top: 2px; font-size: .94rem; box-shadow: 0 0 0 4px var(--panel-bg), var(--shadow); }
+  .step-content { flex: 1 1 auto; min-width: 0; padding: 16px 16px 18px; }
+  .faq-item summary { padding: 14px 16px; font-size: .95rem; }
+  .faq-item .answer { padding: 12px 16px 16px; }
+  .footer-top { gap: 14px 24px; }
+  .footer-meta { flex-direction: column; align-items: flex-start; gap: 6px; }
+}
+
+@media (max-width: 660px) {
+  .partner-gallery { grid-template-columns: 1fr; }
+  .partner-logo-wrap { width: 72px; height: 72px; padding: 7px; border-radius: 18px; }
+  .partner-head { gap: 12px; }
+  .partner-btn { width: 100%; }
+  .partner-id h3 { font-size: 1.1rem; }
+}
+
+@media (max-width: 600px) {
+  .md-snackbar { bottom: 84px; padding: 10px 12px; }
+  .fab { height: 52px; padding: 0 16px 0 13px; font-size: .85rem; }
+  .fab .material-symbols-rounded { font-size: 21px; }
+}
+
+@media (max-width: 480px) {
+  :root { --gutter: 16px; }
+  .nav-inner { gap: 8px; }
+  .nav-cta { padding: 0 12px; height: 36px; font-size: .8rem; }
+  .menu-btn { width: 38px; height: 38px; }
+  .brand-name { font-size: 1.05rem; }
+  .brand-tag { font-size: .65rem; padding: 2px 7px; }
+  .hero { padding: 26px 22px; border-radius: 22px; }
+  .hero h1 { margin-bottom: 12px; }
+  .hero p { margin-bottom: 20px; }
+  .hero .cta-group { gap: 8px; }
+  .hero .cta-group > * { flex: 1 1 auto; }
+  .btn { padding: 10px 16px; font-size: .88rem; }
+  .hero .chip-group { gap: 6px; margin-top: 16px; }
+  .md-chip { font-size: .76rem; padding: 6px 11px; }
+  .target-card, .process-card { padding: 16px; }
+  .target-card { grid-template-columns: 44px minmax(0, 1fr); column-gap: 12px; }
+  .target-card .icon-wrap, .process-card .icon-wrap { width: 44px; height: 44px; border-radius: 13px; }
+  .target-card .icon-wrap .material-symbols-rounded, .process-card .icon-wrap .material-symbols-rounded { font-size: 24px; }
+  .sec-head { margin-bottom: 18px; }
+  .panel { padding: 18px 14px; }
+  .md-dialog-overlay { padding: 12px; }
+  .md-dialog { max-height: 90vh; border-radius: 24px; }
+  .md-dialog-header { padding: 14px 10px 12px 16px; }
+  .md-dialog-body { padding: 4px 16px 18px; }
+  .md-dialog-actions { flex-direction: column-reverse; padding: 10px 14px 14px; }
+  .md-dialog-actions > * { width: 100%; }
+  .md-dialog.confirm-dialog .md-dialog-header { padding: 24px 18px 4px; }
+  .md-dialog.confirm-dialog .md-dialog-body { padding: 0 18px 16px; }
+  .md-dialog.confirm-dialog .md-dialog-actions { padding: 4px 14px 18px; }
+  .partner-card { padding: 18px 16px; }
+  .partner-desc { font-size: .9rem; }
+  .partner-gallery figcaption { font-size: .77rem; }
+  .footer-related a { font-size: .8rem; }
+  .md-snackbar { gap: 8px; }
+  .md-snackbar .material-symbols-rounded { font-size: 20px; }
+  .md-snackbar .action-btn { padding: 8px 6px; }
+}
+
+@media (max-width: 370px) {
+  .brand-tag { display: none; }
+  .nav-cta { padding: 0 10px; }
+}
+
+/* ---------- 20. Motion & print ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: .001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .001ms !important;
+    scroll-behavior: auto !important;
+  }
+  .js .reveal { opacity: 1; transform: none; }
+  .nav-links.open { animation: none; }
+  #xmasSnow { display: none; }
+}
+
+@media print {
+  .top-app-bar, .fab, .disclaimer-banner, .md-snackbar, .md-dialog-overlay,
+  .scroll-progress, .menu-btn, .nav-cta { display: none !important; }
+  body { background: #fff; color: #000; }
+  .hero, .panel, .site-footer, .md-card, .partner-card, .step-content, .faq-item { background: #fff !important; box-shadow: none !important; }
+  .hero { border: 1px solid #ccc; color: #000; }
+  .hero p, .hero h1, .hero h1 .accent { color: #000 !important; opacity: 1; }
+  .hero .hero-art { display: none; }
+  .js .reveal { opacity: 1; transform: none; }
+  .section { padding: 20px 0; }
+  .footer-related a, .md-chip { border: 1px solid #ccc; }
+}
+
+/* ============================================================
+   Christmas theme — active 12/25 00:00 to 12/31 23:59 (local time)
+   Toggled by adding .xmas to <html>; also previewable via ?xmas=1
+   ============================================================ */
+html.xmas {
+  --primary: #b3261e;
+  --on-primary: #ffffff;
+  --primary-container: #ffdad6;
+  --on-primary-container: #410002;
+  --secondary-container: #fff0cf;
+  --on-secondary-container: #3b2d00;
+  --tertiary: #f9a825;
+  --tertiary-container: #d7f5d9;
+  --on-tertiary-container: #0b3b12;
+  --surface: #fffbf7;
+  --surface-2: #fdf1ec;
+  --surface-3: #f8e6df;
+  --on-surface: #211a17;
+  --on-surface-variant: #5a4a44;
+  --outline: #8a766f;
+  --outline-variant: #dcc8c0;
+  --card-bg: #fffdfb;
+  --panel-bg: #fdf1ec;
+  --brand-logo-bg: #b3261e;
+  --on-success: #ffffff;
+  --nav-bg: rgba(11, 45, 25, .92);
+  --nav-bg-scrolled: rgba(9, 36, 20, .97);
+  --hero-band:
+    radial-gradient(70% 85% at 100% 0%, rgba(255, 213, 79, .18) 0%, transparent 60%),
+    radial-gradient(55% 70% at 0% 100%, rgba(255, 255, 255, .10) 0%, transparent 65%),
+    linear-gradient(130deg, #0b3b22 0%, #14532d 48%, #7f1d1d 100%);
+  --hero-fg: #ffffff;
+  --hero-accent: #ffd54f;
+  --hero-chip-bg: rgba(255, 255, 255, .12);
+  --hero-chip-border: rgba(255, 255, 255, .28);
+}
+
+html.xmas .top-app-bar {
+  background: linear-gradient(100deg, #0b3b22 0%, #1b5e20 48%, #8e0000 100%);
+  border-bottom-color: transparent;
+}
+
+html.xmas .top-app-bar.scrolled {
+  background: linear-gradient(100deg, #082d19 0%, #14401a 48%, #7f0000 100%);
+  border-bottom-color: transparent;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, .28);
+}
+
+html.xmas .brand-name { color: #ffffff; }
+html.xmas .brand-tag { background: #ffd54f; color: #3e2723; }
+html.xmas .nav-links a { color: rgba(255, 255, 255, .86); }
+html.xmas .nav-links a:hover { background: rgba(255, 255, 255, .14); color: #ffffff; }
+html.xmas .nav-links a.active { background: rgba(255, 255, 255, .18); color: #ffffff; }
+html.xmas .nav-links a.active .material-symbols-rounded { color: #ffd54f; }
+html.xmas .nav-sep { background: rgba(255, 255, 255, .25); }
+html.xmas .nav-cta { background: #ffd54f; color: #3e2723; box-shadow: none; }
+html.xmas .nav-cta:hover { background: #ffe082; box-shadow: none; }
+html.xmas .menu-btn { color: #ffffff; }
+html.xmas .menu-btn:hover { background: rgba(255, 255, 255, .14); }
+html.xmas .scroll-progress > span { background: linear-gradient(90deg, #ffd54f, #ffe082); }
+
+html.xmas .disclaimer-banner { background: #8e0000; color: #ffffff; }
+html.xmas .disclaimer-banner .material-symbols-rounded { color: #ffd54f; }
+
+html.xmas .hero .md-chip { background: var(--hero-chip-bg); border-color: var(--hero-chip-border); color: #ffffff; }
+html.xmas .hero .md-chip .material-symbols-rounded { color: #ffd54f; }
+html.xmas .hero .md-chip:first-child { background: #ffd54f; border-color: transparent; color: #3e2723; }
+html.xmas .hero .md-chip:first-child .material-symbols-rounded { color: #3e2723; }
+html.xmas .hero-art::before {
+  background: radial-gradient(circle at 35% 30%, rgba(255, 255, 255, .16), rgba(255, 255, 255, .02) 62%, transparent 76%);
+  border-color: rgba(255, 255, 255, .18);
+}
+html.xmas .hero-art .material-symbols-rounded { color: #ffffff; opacity: .32; }
+html.xmas .apply-status-badge { background: rgba(255, 255, 255, .94); color: #1b5e20; border-color: transparent; }
+
+/* dark-green footer for the Christmas theme */
+html.xmas .site-footer { background: #0b1a10; border-top-color: rgba(255, 255, 255, .12); color: rgba(255, 255, 255, .72); }
+html.xmas .footer-top { border-bottom-color: rgba(255, 255, 255, .14); }
+html.xmas .f-brand { color: #ffffff; }
+html.xmas .f-logo { background: #ffd54f; color: #3e2723; }
+html.xmas .f-contact p { color: rgba(255, 255, 255, .76); }
+html.xmas .f-contact .material-symbols-rounded { color: #ffd54f; }
+html.xmas .footer-info { border-top-color: rgba(255, 255, 255, .14); }
+html.xmas .disclaimer-text { color: rgba(255, 255, 255, .64); }
+html.xmas .disclaimer-text strong { color: #ffffff; }
+html.xmas .related-title { color: #ffffff; }
+html.xmas .footer-related a { background: rgba(255, 255, 255, .06); border-color: rgba(255, 255, 255, .16); color: #ffffff; }
+html.xmas .footer-related a:hover { background: rgba(255, 255, 255, .11); border-color: #ffd54f; color: #ffffff; }
+html.xmas .footer-related a .material-symbols-rounded { color: #ffd54f; }
+html.xmas .footer-related a .related-arrow { color: rgba(255, 255, 255, .55); }
+html.xmas .footer-related a:hover .related-arrow { color: #ffd54f; }
+html.xmas .footer-meta { border-top-color: rgba(255, 255, 255, .14); color: rgba(255, 255, 255, .52); }
+
+@media (max-width: 1100px) {
+  html.xmas .nav-links {
+    background: #0c2c1a;
+    border-bottom-color: rgba(255, 255, 255, .16);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, .45);
+  }
+  html.xmas .nav-links a { color: rgba(255, 255, 255, .88); }
+  html.xmas .nav-links a:hover { background: rgba(255, 255, 255, .10); color: #ffffff; }
+  html.xmas .nav-links a.active { background: rgba(255, 255, 255, .18); color: #ffffff; }
+}
+
+/* santa hat on the brand logo */
+html.xmas .brand-logo::before {
+  content: "";
+  position: absolute;
+  z-index: 3;
+  left: 50%;
+  top: -12px;
+  width: 0;
+  height: 0;
+  transform: translateX(-46%) rotate(18deg);
+  border-left: 7px solid transparent;
+  border-right: 7px solid transparent;
+  border-bottom: 13px solid #c62828;
+  filter: drop-shadow(0 1px 1px rgba(0, 0, 0, .25));
+}
+
+html.xmas .brand-logo::after {
+  content: "";
+  position: absolute;
+  z-index: 4;
+  left: 50%;
+  top: -15px;
+  width: 7px;
+  height: 7px;
+  margin-left: 6px;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .2);
+}
+
+html.xmas .partner-card::before { background: linear-gradient(90deg, #54ca72, #ffd54f 42%, #b3261e 100%); }
+
+/* snowfall canvas */
+#xmasSnow {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 200;
+}
+
+</style>
+
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+</head>
+<body>
+
+<nav class="top-app-bar" id="topBar" aria-label="主导航">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top" aria-label="狗屁数学招生网站 · 返回顶部">
+      <span class="brand-logo" aria-hidden="true"></span>
+      <span class="brand-name">狗屁数学</span>
+      <span class="brand-tag">招生网站</span>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="#targets"><span class="material-symbols-rounded" aria-hidden="true">target</span>招生对象</a>
+      <a href="#exam"><span class="material-symbols-rounded" aria-hidden="true">quiz</span>入学测试</a>
+      <a href="#process"><span class="material-symbols-rounded" aria-hidden="true">timeline</span>报名流程</a>
+      <a href="#faq"><span class="material-symbols-rounded" aria-hidden="true">help</span>常见问题</a>
+      <a href="#partner"><span class="material-symbols-rounded" aria-hidden="true">handshake</span>合作伙伴</a>
+      <span class="nav-sep" aria-hidden="true"></span>
+      <a href="https://tmpgpbxb.github.io/gpbxb/"><span class="material-symbols-rounded" aria-hidden="true">home</span>官网首页</a>
+      <a href="https://tmpgpbxb.github.io/math/"><span class="material-symbols-rounded" aria-hidden="true">calculate</span>数学工具</a>
+    </div>
+    <button class="nav-cta" type="button" data-apply>
+      <span class="material-symbols-rounded" aria-hidden="true">edit_note</span><span>立即报名</span>
+    </button>
+    <button class="menu-btn" id="menuBtn" type="button" aria-controls="navLinks" aria-expanded="false" aria-label="打开导航菜单">
+      <span class="material-symbols-rounded" id="menuIcon" aria-hidden="true">menu</span>
+    </button>
+  </div>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+</nav>
+
+<div class="disclaimer-banner" role="note">
+  <span class="material-symbols-rounded" aria-hidden="true">warning</span>
+  <span><strong>郑重声明：</strong>本页面为纯属虚构的恶搞/娱乐性质页面。不存在任何真实的招生、收费或教育培训业务。请勿当真，切勿转账！</span>
+</div>
+
+<main id="main">
+
+  <div class="wrap hero-wrap">
+    <header class="hero" id="top">
+      <div class="hero-copy">
+        <h1><span class="title-part">2027 秋季</span><span class="title-part"><span class="accent">"渡劫"</span>招生简章</span></h1>
+        <p>君兰中学周边 1 亿+ 家长的"无奈之选"。<br>只要你敢来，荣哥就敢教（不包会）。</p>
+        <div class="cta-group">
+          <button id="applyBtn" class="btn btn-filled ripple" type="button">
+            <span class="material-symbols-rounded" aria-hidden="true">edit_note</span>立即报名
+          </button>
+          <a href="#exam" class="btn btn-tonal ripple">
+            <span class="material-symbols-rounded" aria-hidden="true">menu_book</span>查看考试大纲
+          </a>
+        </div>
+        <div class="apply-status-badge" id="statusBadge" role="status">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>已成功报名 · 大马正在赶来</span>
+        </div>
+        <div class="chip-group">
+          <span class="md-chip"><span class="material-symbols-rounded" aria-hidden="true">check_circle</span>零基础友好</span>
+          <span class="md-chip outline"><span class="material-symbols-rounded" aria-hidden="true">hail</span>免费大马接送</span>
+          <span class="md-chip outline"><span class="material-symbols-rounded" aria-hidden="true">lunch_dining</span>附赠肚皮味锅盔</span>
+          <span class="md-chip outline"><span class="material-symbols-rounded" aria-hidden="true">hotel</span>25小时留宿</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <span class="material-symbols-rounded">school</span>
+      </div>
+    </header>
+  </div>
+
+  <section class="section" id="targets">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>我们在寻找怎样的"天选之子"？</h2>
+        <p class="sec-sub">只要你符合以下任意一条，狗屁补习班的大门就为你敞开</p>
+      </div>
+      <div class="grid-3">
+        <article class="target-card md-card reveal">
+          <div class="icon-wrap"><span class="material-symbols-rounded" aria-hidden="true">trending_down</span></div>
+          <h3>"狗屁发挥"型</h3>
+          <p>数学成绩长期稳定在 0 - 72 分之间，完美避开所有正确答案，拥有极强的抗挫折能力。</p>
+        </article>
+        <article class="target-card md-card reveal">
+          <div class="icon-wrap"><span class="material-symbols-rounded" aria-hidden="true">psychology_alt</span></div>
+          <h3>"天生扎啤"型</h3>
+          <p>一看到辅助线就头晕目眩，认为所有的三角形都是等边三角形，对空间几何有天然的排斥反应。</p>
+        </article>
+        <article class="target-card md-card reveal">
+          <div class="icon-wrap"><span class="material-symbols-rounded" aria-hidden="true">lunch_dining</span></div>
+          <h3>"来都来了，先吃饭吧"型</h3>
+          <p>来补习班的根本目的不是为了学习，而是为了品尝荣哥亲手制作的"狗屁锅盔大套餐"和"马尿碳酸饮料"。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="exam">
+    <div class="wrap">
+      <div class="panel">
+        <div class="sec-head reveal">
+          <h2>严苛的"入学测试"</h2>
+          <p class="sec-sub">想要成为荣哥的关门弟子？先过这三关</p>
+        </div>
+        <div class="stepper">
+          <div class="step reveal">
+            <div class="step-marker">1</div>
+            <div class="step-content">
+              <h4>笔试：荣哥语录默写</h4>
+              <p>准确默写出"你们只管努力，剩下的都交给狗屁补习班"、"态度决定高度"等核心语录，错一字扣 TREE(3) 分。</p>
+              <span class="tag"><span class="material-symbols-rounded" aria-hidden="true">warning</span>淘汰率 30%</span>
+            </div>
+          </div>
+          <div class="step reveal">
+            <div class="step-marker">2</div>
+            <div class="step-content">
+              <h4>面试：锅盔耐力测试</h4>
+              <p>在 3 分钟内吃完十个刚出炉的"肚皮味锅盔"，且全程不能喝水，以测试学生的咬合力和意志力。</p>
+              <span class="tag"><span class="material-symbols-rounded" aria-hidden="true">warning</span>淘汰率 50%</span>
+            </div>
+          </div>
+          <div class="step reveal">
+            <div class="step-marker">3</div>
+            <div class="step-content">
+              <h4>体能：御马飞行考核</h4>
+              <p>成功驯服补习班专属的"大马"，并骑着它绕君兰中学操场狂奔114圈，证明你拥有强健的体魄来应对 25 小时的高强度留宿。</p>
+              <span class="tag tag-success"><span class="material-symbols-rounded" aria-hidden="true">star</span>终极考验</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="process">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>报名四步曲</h2>
+        <p class="sec-sub">流程极简，主打一个"强买强卖"</p>
+      </div>
+      <div class="grid-3">
+        <article class="process-card md-card reveal">
+          <div class="icon-wrap"><span class="material-symbols-rounded" aria-hidden="true">edit_note</span></div>
+          <h3>Step 1: 签署协议</h3>
+          <p>家长需亲笔签署<a class="agreement-link" role="button" tabindex="0" data-open-dialog="dialog1">《自愿放弃普高承诺书》</a>及<a class="agreement-link" role="button" tabindex="0" data-open-dialog="dialog2">《大马饲料费代缴协议》</a>。</p>
+        </article>
+        <article class="process-card md-card reveal">
+          <div class="icon-wrap"><span class="material-symbols-rounded" aria-hidden="true">payments</span></div>
+          <h3>Step 2: 缴纳押金</h3>
+          <p>缴纳 1980 元"狗屁专属班"月度押金（支持锅盔抵现，汇率 10:1）。</p>
+        </article>
+        <article class="process-card md-card reveal">
+          <div class="icon-wrap"><span class="material-symbols-rounded" aria-hidden="true">checkroom</span></div>
+          <h3>Step 3: 领取校服</h3>
+          <p>领取印有"狗屁数学"四个大字的定制校服，穿上它，你就是北滘街头最靓的仔。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="panel">
+        <div class="sec-head reveal">
+          <h2>FAQ · 家长最关心的"坑"</h2>
+          <p class="sec-sub">点击展开查看荣哥的硬核回复</p>
+        </div>
+        <div class="faq-list reveal">
+          <details class="faq-item" open>
+            <summary>Q: 报了名如果学不会，能退钱吗？<span class="material-symbols-rounded faq-icon" aria-hidden="true">expand_more</span></summary>
+            <div class="answer">A: 绝对不能。但如果你实在学不会，我们可以把你留下来当助教，主要负责每天给荣哥放狗屁和喂大马，包吃包住（被马踹死不负责）。</div>
+          </details>
+          <details class="faq-item">
+            <summary>Q: 页面上写的"全天25小时服务"是认真的吗？一天不是只有24小时吗？<span class="material-symbols-rounded faq-icon" aria-hidden="true">expand_more</span></summary>
+            <div class="answer">A: 这是荣哥利用量子力学和相对论为补习班争取到的"额外一小时"。多出来的这 1 小时，专门用来给学生灌输"态度决定高度"的鸡汤，不属于正常物理时间（狗屁补习班里没有科学）。</div>
+          </details>
+          <details class="faq-item">
+            <summary>Q: 大马接送安全吗？会不会迟到？<span class="material-symbols-rounded faq-icon" aria-hidden="true">expand_more</span></summary>
+            <div class="answer">A: 我们的"大马"均经过君兰中学交警大队认证，不仅不堵车，还能走绿化带(扣分不怪我们)。唯一的缺点是偶尔会停下来吃路边的草，导致"轻微"迟到。</div>
+          </details>
+          <details class="faq-item">
+            <summary>Q: 饮品里的"马尿"是真的吗？<span class="material-symbols-rounded faq-icon" aria-hidden="true">expand_more</span></summary>
+            <div class="answer">A: 当然是真的！那是荣哥养的大马排出来的尿，不喝吓一跳，一喝不吱声。</div>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="partner">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <h2>后勤保障 · 合作伙伴</h2>
+        <p class="sec-sub">学生只管努力，吃饭交给狗屁补习班和绿化带食品</p>
+      </div>
+      <article class="partner-card reveal">
+        <div class="partner-head">
+          <div class="partner-logo-wrap">
+            <img class="partner-logo" src="assets/logo-greenbelt.svg" alt="绿化带食品供应无限公司 Logo" width="72" height="72">
+          </div>
+          <div class="partner-id">
+            <h3>绿化带食品供应无限公司</h3>
+            <div class="partner-en">GREENBELT FOODS ∞ · 战略合作伙伴 · 量大管饱</div>
+          </div>
+          <a class="btn btn-outlined ripple partner-btn" href="https://tmpgpbxb.github.io/lvhuadai/" target="_blank" rel="noopener">访问合作伙伴官网 ↗</a>
+        </div>
+        <p class="partner-desc">报名狗屁补习班，附带的早中午餐和课间加餐由战略合作伙伴供应：<strong>学生餐</strong>有肉类（肚皮）、米面（锅盔）、饮品（马尿），此外还负责提供绿化带作为菜品，保证学生“荤素搭配、草本加持”；<strong>大马</strong>接送的口粮也由该公司按“绿化带包围大马”方针专供（合约规定甲方自费）。课间加餐盒为双方联名：肚皮、锅盔、饮品加绿化带，课间十分钟，能量一整节。</p>
+        <div class="partner-tags">
+          <span class="md-chip"><span class="material-symbols-rounded" aria-hidden="true">restaurant</span>学生餐 · 荤素搭配</span>
+          <span class="md-chip"><span class="material-symbols-rounded" aria-hidden="true">grass</span>大马饲料 · 甲方自费</span>
+          <span class="md-chip"><span class="material-symbols-rounded" aria-hidden="true">lunch_dining</span>课间加餐盒 · 3 锅盔 / 盒</span>
+          <span class="md-chip"><span class="material-symbols-rounded" aria-hidden="true">bolt</span>大马接送能量站</span>
+        </div>
+        <div class="partner-gallery">
+          <figure>
+            <img src="assets/meal-tray.jpg" alt="学生餐：锅盔、米饭、肚皮肉、绿化带和绿色饮品" loading="lazy" width="1600" height="1168">
+            <figcaption>学生餐：肉类（肚皮）+ 米面（锅盔）+ 饮品（马尿）+ 绿化带</figcaption>
+          </figure>
+          <figure>
+            <img src="assets/horse.jpg" alt="大马在草地上吃草" loading="lazy" width="1800" height="1200">
+            <figcaption>大马：狗屁补习班唯一指定接送用交通工具，口粮由合作伙伴专供</figcaption>
+          </figure>
+        </div>
+        <p class="partner-note">注：以上均为虚构恶搞设定，不存在真实业务、收费或报名；绿化带不是食品，请勿当真。</p>
+      </article>
+    </div>
+  </section>
+
+</main>
+
+<button type="button" class="fab fab-extended" id="applyFab" aria-label="报名" title="报名" data-apply>
+  <span class="material-symbols-rounded" aria-hidden="true">edit_note</span>报名
+</button>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="f-brand">
+        <span class="f-logo material-symbols-rounded" aria-hidden="true">school</span>
+        <span>狗屁数学补习班 · 招生办</span>
+      </div>
+      <div class="f-contact">
+        <p><span class="material-symbols-rounded" aria-hidden="true">location_on</span>地址：君兰中学正对面 狗屁大道 114514 号</p>
+        <p><span class="material-symbols-rounded" aria-hidden="true">call</span>招生热线：191 9178 1313</p>
+      </div>
+    </div>
+    <div class="stats">
+      <script src="https://www.stats4u.net/s4u.js"
+              data-id="8793744698"
+              data-style="950"
+              data-params="form=panel&c1=f5f5f5&c2=0084ff&el=1,2,3,4,5,6&t=%E8%A2%AB%E9%AA%97%E7%9A%84%E6%89%8E%E5%95%A4%E6%95%B0"
+              data-screen="1"
+              async>
+      </script>
+    </div>
+    <div class="footer-info">
+      <div class="disclaimer-text">
+        <p><strong>【法律与免责声明】</strong></p>
+        <p>1. 本招生页面所有内容均为创作者出于娱乐、恶搞或前端编程练习目的而虚构。</p>
+        <p>2. 现实中不存在"狗屁补习班"，不提供任何真实的教育培训、学历提升或考试保过服务。</p>
+        <p>3. 任何试图向本页面提供的联系方式转账、报名或签署协议的行为，均为无效且荒谬的。请广大网友及未成年人保持理智，切勿上当受骗。</p>
+      </div>
+      <div class="footer-related">
+        <h3 class="related-title">相关站点</h3>
+        <a href="https://tmpgpbxb.github.io/gpbxb/"><span class="material-symbols-rounded" aria-hidden="true">home</span>官网首页<span class="material-symbols-rounded related-arrow" aria-hidden="true">arrow_outward</span></a>
+        <a href="https://tmpgpbxb.github.io/math/"><span class="material-symbols-rounded" aria-hidden="true">calculate</span>狗屁数学（网页版 / 下载）<span class="material-symbols-rounded related-arrow" aria-hidden="true">arrow_outward</span></a>
+        <a href="https://tmpgpbxb.github.io/lvhuadai/"><span class="material-symbols-rounded" aria-hidden="true">restaurant</span>绿化带食品（合作伙伴）<span class="material-symbols-rounded related-arrow" aria-hidden="true">arrow_outward</span></a>
+      </div>
+    </div>
+    <div class="footer-meta">
+      <p class="copyright">© 2026 狗屁补习班项目组 · 仅供娱乐 · Material 3 Design</p>
+      <p class="last-updated"><span class="material-symbols-rounded" aria-hidden="true">update</span>最后更新 <time id="lastUpdated" datetime="2026-12-19T17:30+08:00">2026 年 12 月 19 日 17:30</time></p>
+    </div>
+  </div>
+</footer>
+
+<!-- Snackbar -->
+<div id="snackbar" class="md-snackbar" role="status" aria-live="polite">
+  <span class="material-symbols-rounded" aria-hidden="true">check_circle</span>
+  <div class="snackbar-text">
+    <div class="snackbar-title">报名成功！</div>
+    <div class="snackbar-desc">荣哥已派出大马去接你，你马上就可以成为狗屁补习班的学生了。</div>
+  </div>
+  <button class="action-btn" type="button" data-snackbar-close>知道了</button>
+</div>
+
+<!-- Confirm Dialog -->
+<div id="confirmDialog" class="md-dialog-overlay" aria-hidden="true">
+  <div class="md-dialog confirm-dialog" role="dialog" aria-modal="true" aria-labelledby="confirm-title">
+    <div class="md-dialog-header">
+      <span class="material-symbols-rounded confirm-icon" aria-hidden="true">edit_note</span>
+      <h3 id="confirm-title">确认报名</h3>
+    </div>
+    <div class="md-dialog-body">
+      <p>你确定要报名"狗屁补习班"吗？</p>
+      <div class="confirm-warning">
+        <span class="material-symbols-rounded" aria-hidden="true">warning</span>
+        报名后无法退款，大马会立即出发去接你！
+      </div>
+    </div>
+    <div class="md-dialog-actions">
+      <button class="btn btn-text" type="button" data-close-dialog>我再想想</button>
+      <button class="btn btn-filled" type="button" data-confirm-apply>确认报名</button>
+    </div>
+  </div>
+</div>
+
+<!-- Dialog 1 -->
+<div id="dialog1" class="md-dialog-overlay" aria-hidden="true">
+  <div class="md-dialog" role="dialog" aria-modal="true" aria-labelledby="dialog1-title">
+    <div class="md-dialog-header">
+      <span class="dialog-icon material-symbols-rounded" aria-hidden="true">edit_note</span>
+      <h3 id="dialog1-title">自愿放弃普高承诺书</h3>
+      <button class="md-icon-button" type="button" data-close-dialog aria-label="关闭"><span class="material-symbols-rounded" aria-hidden="true">close</span></button>
+    </div>
+    <div class="md-dialog-body">
+      <p class="doc-num">编号：GP-2026-114514</p>
+
+      <h4>第一章 总则</h4>
+      <p><span class="article-num">第一条</span>本承诺书由"狗屁补习班"（以下简称"甲方"）与学生监护人（以下简称"乙方"）共同签署，具有不可撤销的法律效力（虽然并没有）。签署地点为甲方位于君兰中学正对面的荣哥办公室，签署时间为一个乙方事后无论如何都想不起来的下午。</p>
+      <p><span class="article-num">第二条</span>乙方在此郑重声明：经充分考虑、反复权衡、夜观天象及求神拜佛后，自愿放弃其子女考取普通高中的权利与义务，并在此基础上进一步放弃职高、重高、技校、中专、五年一贯制、三加二、国际班、艺考、体考、强基计划以及一切已知与未知的升学路径。</p>
+      <p><span class="article-num">第三条</span>本承诺书所称"普高"，指普通高级中学；所称"职高"，指职业高级中学；所称"重高"，指重点高级中学；所称"任何高"，指乙方子女未来可能考上的、尚未被命名的任何一所学校。为免歧义，上述范围包括但不限于：民办高中、国际学校、海外高中，以及乙方亲戚口中"别人家孩子"所就读的那一所。</p>
+      <p><span class="article-num">第四条</span>甲方承诺以"把每一道题讲明白"为最高宗旨，秉持"学生只管努力，剩下的都交给狗屁补习班"的基本原则，提供初中数学辅导、三餐、留宿、大马接送等全套服务。甲方不承诺提分，不承诺上岸，不承诺渡劫成功；甲方仅承诺不抛弃、不放弃、不退款。</p>
+
+      <h4>第二章 权利与义务</h4>
+      <p><span class="article-num">第五条</span>甲方有权在授课过程中使用"态度决定高度""你们只管努力"等核心语录对学生进行高强度精神鼓舞，每日不少于三十次。乙方不得以"孩子已经会背了"为由请求减少语录次数，亦不得在旁记录每次重复的间隔时间。</p>
+      <p><span class="article-num">第六条</span>甲方有权要求学生默写上述语录。错一字扣 TREE(3) 分，分数不足者需在次日早餐时向荣哥当面朗诵全文，朗诵期间不得咀嚼锅盔，不得喝水，不得以咳嗽示意自己需要喝水。</p>
+      <p><span class="article-num">第七条</span>乙方应按月足额缴纳学费，配合甲方完成入学测试、锅盔耐力测试、御马飞行考核等全部流程，并在考核失败后自愿接受"再考一次"的安排。再考仍失败的，参照前句执行。</p>
+      <p><span class="article-num">第八条</span>乙方承诺不在家长群内散布"补习班不靠谱""荣哥讲的听不懂""大马有异味"等不利于甲方的言论。确有必要表达的，应事先与荣哥办公室当面沟通，沟通时长不少于两小时，且全程不得录音。</p>
+      <p><span class="article-num">第九条</span>乙方子女在补习班期间产生的所有错题、草稿纸、涂鸦，以及写满"我不会"的便利贴，均归甲方所有。甲方有权将其装订成册，作为教学成果在家长会上对外展示，展示时不得遮挡乙方子女的姓名。</p>
+
+      <h4>第三章 违约责任</h4>
+      <p><span class="article-num">第十条</span>乙方违反本承诺书任一条款的，应向甲方支付违约金。违约金以锅盔计价，汇率十比一，即十元人民币折合一个肚皮味锅盔；违约金上限为乙方家中当月剩余的米面粮油，甲方上门自取，运费另计。</p>
+      <p><span class="article-num">第十一条</span>乙方子女在中考中意外考取普通高中的，视为乙方严重违约。乙方应在放榜之日起三日内携带录取通知书原件到荣哥办公室，向大马当面朗读并致歉；经甲方同意，可将录取通知书折成纸飞机在操场放飞，作为补救措施。</p>
+      <p><span class="article-num">第十二条</span>乙方要求退费的，甲方概不受理。乙方确实无法继续学习的，可申请转为助教，主要负责每天给荣哥放狗屁和喂大马，包吃包住，被马踹死不负责。</p>
+      <p><span class="article-num">第十三条</span>乙方子女在校期间如被同学问及"你补的那个班怎么样"，应回答"还行"。回答"就那样"的，视为消极履约，按第十条处理；回答"挺好的"的，属于虚假宣传，同样按第十条处理。</p>
+
+      <h4>第四章 附则</h4>
+      <p><span class="article-num">第十四条</span>本承诺书未尽事宜，由甲乙双方在荣哥办公室当面协商解决。协商不成的，提交大马裁决；大马的裁决为终局裁决，不得上诉，不得申诉，不得在马厩门口静坐。</p>
+      <p><span class="article-num">第十五条</span>本承诺书一式两份，甲方执一份，乙方执一份，大马蹄印一份，三份具有同等法律效力（同样没有）。乙方执有的一份因打印机缺墨可能字迹模糊，一切以甲方执有者为准。</p>
+      <p><span class="article-num">第十六条</span>本承诺书的最终解释权归狗屁补习班所有。如本承诺书与常识冲突，以本承诺书为准；如本承诺书与荣哥的心情冲突，以荣哥的心情为准；如荣哥的心情与大马的心情冲突，以大马为准。</p>
+
+      <div class="seal">
+        <p>甲方（盖章）：狗屁补习班</p>
+        <p>乙方（签字）：___________</p>
+        <p>签署日期：2026 年 ___ 月 ___ 日</p>
+        <div class="stamp">已审批 荣哥</div>
+      </div>
+    </div>
+    <div class="md-dialog-actions">
+      <button class="btn btn-text" type="button" data-close-dialog>我已阅读（并不）</button>
+      <button class="btn btn-filled" type="button" data-close-dialog>签署并放弃普高</button>
+    </div>
+  </div>
+</div>
+
+<!-- Dialog 2 -->
+<div id="dialog2" class="md-dialog-overlay" aria-hidden="true">
+  <div class="md-dialog" role="dialog" aria-modal="true" aria-labelledby="dialog2-title">
+    <div class="md-dialog-header">
+      <span class="dialog-icon material-symbols-rounded" aria-hidden="true">hail</span>
+      <h3 id="dialog2-title">大马饲料费代缴协议</h3>
+      <button class="md-icon-button" type="button" data-close-dialog aria-label="关闭"><span class="material-symbols-rounded" aria-hidden="true">close</span></button>
+    </div>
+    <div class="md-dialog-body">
+      <p class="doc-num">协议编号：HORSE-114514</p>
+
+      <h4>第一条 定义</h4>
+      <p><span class="article-num">1.1</span>"大马"指甲方名下唯一指定接送用交通工具，品种不详，脾气暴躁，身高约 1.8 米（不含鬃毛），体重约 400 公斤（心情好时）至 800 公斤（心情不好时）。大马不具有机动车牌照，不受《道路交通安全法》调整，其行驶轨迹以现场观察为准。</p>
+      <p><span class="article-num">1.2</span>"饲料"指维持大马正常运转所需的一切物质，包括但不限于：青草、胡萝卜、学生的暑假作业、以及家长的血压。</p>
+      <p><span class="article-num">1.3</span>"代缴"指乙方委托甲方代为采购、运输、投喂上述饲料，并按月向乙方结算相关费用的行为。代缴不等于代吃，也不等于代被吃。</p>
+
+      <h4>第二条 服务内容</h4>
+      <p><span class="article-num">2.1</span>甲方提供"大马接送"服务，接送范围限于君兰中学周边三公里。超出三公里的，大马有权拒绝出发，或以"马累了"为由原地休息，休息时长不计入服务时长。</p>
+      <p><span class="article-num">2.2</span>接送时间为每日上学前与放学后各一次，具体时刻以大马当天心情为准，甲方不做分钟级承诺，亦不接受"别人家的马都准时"之类的比较。</p>
+      <p><span class="article-num">2.3</span>大马行驶途中允许走绿化带、人行道，以及其他看上去比较近的小路。因此产生的扣分、罚款、围观、拍照、上热搜，由乙方自行承担，甲方不承担连带责任。</p>
+
+      <h4>第三条 费用构成</h4>
+      <p><span class="article-num">3.1</span>饲料费：按实际投喂量计算，青草每斤八元，胡萝卜每根五元，暑假作业按页计费，每页两元，字迹工整者不打折。</p>
+      <p><span class="article-num">3.2</span>精神抚慰费：大马在接送过程中如遭遇鸣笛、堵车、雨天，以及乙方子女在马背上唱歌等情形，甲方有权收取精神抚慰费，标准为每次三十元。</p>
+      <p><span class="article-num">3.3</span>马蹄磨损费：按里程计收，每公里一元。大马奔跑、跳跃、急停，以及在绿化带中原地转圈的，按双倍计收；转圈超过十圈的，按三倍计收。</p>
+      <p><span class="article-num">3.4</span>上述费用均可在结算时以锅盔抵现，汇率十比一。乙方不得以"锅盔是我自己烙的"为由主张免付，亦不得主张锅盔的成本价。</p>
+
+      <h4>第四条 代缴方式与结算</h4>
+      <p><span class="article-num">4.1</span>甲方于每月最后一日向乙方出具《大马饲料费结算单》，乙方应在收到之日起三日内完成支付。结算单以手写为准，字迹潦草不影响其效力。</p>
+      <p><span class="article-num">4.2</span>乙方逾期未付的，每逾期一日按未付金额的百分之十计收滞纳金，滞纳金同样可以锅盔抵现。以锅盔抵现的，须为当日新烙，凉透的按半价折算。</p>
+      <p><span class="article-num">4.3</span>乙方连续两个月未付的，甲方有权暂停接送服务，并将乙方子女的暑假作业抵扣为饲料。抵扣后作业不予归还，乙方不得索要，不得追问大马是否喜欢数学。</p>
+
+      <h4>第五条 双方权利义务</h4>
+      <p><span class="article-num">5.1</span>甲方应保证大马在出发前已完成进食、饮水，以及与荣哥的日常对话。大马未进食的，甲方应提前告知乙方，乙方可选择等待，或选择步行，或选择相信大马。</p>
+      <p><span class="article-num">5.2</span>乙方应保证其子女不在马背上写作业、不吃锅盔、不唱歌，不与大马对视超过十秒，不在马背上讨论"这匹马到底是不是马"。</p>
+      <p><span class="article-num">5.3</span>乙方子女在马背上掉落书包、水杯、试卷的，甲方不负责追回。试卷被大马踩踏的，视为已批改；被咬去一角的，视为已订正。</p>
+
+      <h4>第六条 迟到、早退与不可抗力</h4>
+      <p><span class="article-num">6.1</span>因大马中途停下吃草导致的迟到，属于本协议项下的正常服务状态，不构成违约，甲方不承担任何责任，亦无需补偿课时。</p>
+      <p><span class="article-num">6.2</span>因大马受惊、发脾气，以及突然决定往回走导致的早退，同样不构成违约。乙方可于次日向荣哥口头反映，荣哥有权不作回应。</p>
+      <p><span class="article-num">6.3</span>地震、台风、暴雨，以及君兰中学临时放假，属于不可抗力，双方互不追责。大马在不可抗力期间的口粮仍由乙方按日结算，理由是马不会因为放假就不饿。</p>
+
+      <h4>第七条 安全与保险</h4>
+      <p><span class="article-num">7.1</span>乙方应自行评估子女乘坐大马的风险。乙方子女被马踹、被马甩、被马喷鼻息、被马啃头发，均属正常风险范围，不构成甲方的过错。</p>
+      <p><span class="article-num">7.2</span>甲方不提供任何保险。乙方坚持投保的，可自行前往保险公司咨询，并如实告知标的物为一匹马；保险公司拒保的，不影响本协议继续履行。</p>
+      <p><span class="article-num">7.3</span>乙方子女在马背上受伤的，甲方应第一时间提供创可贴一张、锅盔半个，并协助联系就近诊所。创可贴与锅盔不计入费用，属于甲方的诚意。</p>
+
+      <h4>第八条 争议解决</h4>
+      <p><span class="article-num">8.1</span>因本协议产生的争议，双方应友好协商；协商不成的，提交大马裁决。大马裁决以嘶鸣一声为同意、跺蹄两下为反对、转身离开为不予受理。</p>
+      <p><span class="article-num">8.2</span>大马裁决作出后立即生效，不得申请复议，不得申请仲裁，不得向消费者协会投诉一匹马。</p>
+
+      <h4>第九条 生效</h4>
+      <p><span class="article-num">9.1</span>本协议自双方签字（并按蹄印）之日起生效，有效期至乙方子女初中毕业或大马退休，以先到者为准。大马退休的认定标准为：连续三日拒绝出栏。</p>
+      <p><span class="article-num">9.2</span>本协议一式三份，甲方、乙方、大马各执一份。大马执有的一份带有草料味，请乙方不要以味道为由要求更换。</p>
+      <p><span class="article-num">9.3</span>本协议最终解释权归狗屁补习班所有。如与常识冲突，以大马的心情为准。</p>
+
+      <div class="seal">
+        <p>甲方：狗屁补习班（大马代理人：荣哥）</p>
+        <p>乙方（监护人签字）：___________</p>
+        <p>大马（蹄印）：🐴</p>
+        <p>签署日期：2026 年 ___ 月 ___ 日</p>
+        <div class="stamp">大马已阅</div>
+      </div>
+    </div>
+    <div class="md-dialog-actions">
+      <button class="btn btn-text" type="button" data-close-dialog>我再想想（大马等不及了）</button>
+      <button class="btn btn-filled" type="button" data-close-dialog>同意代缴</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var supportsIO = 'IntersectionObserver' in window;
+
+  /* ---------- top app bar: elevation + scroll progress ---------- */
+  var topBar = document.getElementById('topBar');
+  var progressBar = document.getElementById('scrollProgress');
+  var targetsSection = document.getElementById('targets');
+  var navSpyLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-links a[href^="#"]'));
+  var queued = false;
+
+  function renderScroll() {
+    var y = window.pageYOffset || document.documentElement.scrollTop;
+    if (topBar) topBar.classList.toggle('scrolled', y > 8);
+    if (progressBar) {
+      var max = document.documentElement.scrollHeight - window.innerHeight;
+      progressBar.style.transform = 'scaleX(' + (max > 0 ? Math.min(1, y / max) : 0) + ')';
+    }
+    if (targetsSection && y < targetsSection.offsetTop - 140) {
+      navSpyLinks.forEach(function (a) {
+        a.classList.remove('active');
+        a.removeAttribute('aria-current');
+      });
+    }
+    queued = false;
+  }
+
+  window.addEventListener('scroll', function () {
+    if (queued) return;
+    queued = true;
+    window.requestAnimationFrame(renderScroll);
+  }, { passive: true });
+
+  renderScroll();
+
+  /* ---------- reveal on scroll ---------- */
+  var revealables = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+
+  if (!supportsIO || reduceMotion) {
+    revealables.forEach(function (el) { el.classList.add('is-visible'); });
+  } else {
+    var revealObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+    revealables.forEach(function (el) { revealObserver.observe(el); });
+  }
+
+  /* ---------- scroll spy ---------- */
+  var navAnchors = navSpyLinks;
+  var spied = [];
+  navAnchors.forEach(function (a) {
+    var target = document.querySelector(a.getAttribute('href'));
+    if (target) spied.push({ link: a, section: target });
+  });
+
+  if (supportsIO && spied.length) {
+    var spyObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        spied.forEach(function (pair) {
+          var active = pair.section === entry.target;
+          pair.link.classList.toggle('active', active);
+          if (active) {
+            pair.link.setAttribute('aria-current', 'true');
+          } else {
+            pair.link.removeAttribute('aria-current');
+          }
+        });
+      });
+    }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+    spied.forEach(function (pair) { spyObserver.observe(pair.section); });
+  }
+
+  /* ---------- mobile menu ---------- */
+  var menuBtn = document.getElementById('menuBtn');
+  var menuIcon = document.getElementById('menuIcon');
+  var navLinks = document.getElementById('navLinks');
+  var menuOpen = false;
+
+  function setMenu(open) {
+    if (!menuBtn || !navLinks) return;
+    menuOpen = open;
+    navLinks.classList.toggle('open', open);
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.setAttribute('aria-label', open ? '关闭导航菜单' : '打开导航菜单');
+    if (menuIcon) menuIcon.textContent = open ? 'close' : 'menu';
+  }
+
+  if (menuBtn && navLinks) {
+    menuBtn.addEventListener('click', function () {
+      setMenu(!menuOpen);
+    });
+
+    navLinks.addEventListener('click', function (event) {
+      if (event.target.closest('a')) setMenu(false);
+    });
+
+    window.addEventListener('resize', function () {
+      if (menuOpen && window.innerWidth > 1100) setMenu(false);
+    });
+  }
+
+  /* ---------- ripple ---------- */
+  document.addEventListener('pointerdown', function (event) {
+    if (reduceMotion) return;
+    var host = event.target.closest('.ripple');
+    if (!host) return;
+    var rect = host.getBoundingClientRect();
+    var size = Math.max(rect.width, rect.height) * 2.2;
+    var wave = document.createElement('span');
+    wave.className = 'ripple-wave';
+    wave.style.width = size + 'px';
+    wave.style.height = size + 'px';
+    wave.style.left = (event.clientX - rect.left - size / 2) + 'px';
+    wave.style.top = (event.clientY - rect.top - size / 2) + 'px';
+    host.appendChild(wave);
+    window.setTimeout(function () {
+      if (wave.parentNode) wave.parentNode.removeChild(wave);
+    }, 700);
+  });
+
+  /* ---------- dialogs ---------- */
+  var lastFocused = null;
+
+  function openDialog(id) {
+    var overlay = document.getElementById(id);
+    if (!overlay) return;
+    lastFocused = document.activeElement;
+    overlay.classList.add('show');
+    overlay.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('no-scroll');
+    window.setTimeout(function () {
+      var focusTarget = overlay.querySelector('.md-icon-button') ||
+                        overlay.querySelector('.md-dialog-actions .btn-filled') ||
+                        overlay.querySelector('button');
+      if (focusTarget) focusTarget.focus({ preventScroll: true });
+    }, 80);
+  }
+
+  function closeDialog(id) {
+    var overlay = document.getElementById(id);
+    if (!overlay) return;
+    overlay.classList.remove('show');
+    overlay.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('no-scroll');
+    if (lastFocused && typeof lastFocused.focus === 'function') {
+      lastFocused.focus({ preventScroll: true });
+    }
+    lastFocused = null;
+  }
+
+  /* ---------- snackbar ---------- */
+  var snackbar = document.getElementById('snackbar');
+  var snackbarTimer = null;
+
+  function showSnackbar() {
+    if (!snackbar) return;
+    snackbar.classList.add('show');
+    window.clearTimeout(snackbarTimer);
+    snackbarTimer = window.setTimeout(hideSnackbar, 4200);
+  }
+
+  function hideSnackbar() {
+    if (!snackbar) return;
+    snackbar.classList.remove('show');
+    window.clearTimeout(snackbarTimer);
+  }
+
+  /* ---------- application state (cookie persisted) ---------- */
+  function setCookie(name, value, days) {
+    var d = new Date();
+    d.setTime(d.getTime() + days * 24 * 60 * 60 * 1000);
+    document.cookie = name + "=" + value + ";expires=" + d.toUTCString() + ";path=/";
+  }
+
+  function getCookie(name) {
+    var cookies = document.cookie.split(";");
+    for (var i = 0; i < cookies.length; i++) {
+      var cookie = cookies[i].trim();
+      if (cookie.indexOf(name + "=") === 0) {
+        return cookie.substring(name.length + 1);
+      }
+    }
+    return null;
+  }
+
+  var applyBtn = document.getElementById('applyBtn');
+  var statusBadge = document.getElementById('statusBadge');
+  var applyCtas = Array.prototype.slice.call(document.querySelectorAll('[data-apply]'));
+
+  function isApplied() {
+    return getCookie('goupi_apply') === '1';
+  }
+
+  function markApplied() {
+    if (applyBtn) {
+      applyBtn.disabled = true;
+      applyBtn.innerHTML = '<span class="material-symbols-rounded" aria-hidden="true">check</span>已成功报名';
+      applyBtn.classList.add('applied');
+    }
+    if (statusBadge) statusBadge.classList.add('show');
+  }
+
+  function triggerApply() {
+    if (menuOpen) setMenu(false);
+    if (isApplied()) {
+      showSnackbar();
+      window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+    } else {
+      openDialog('confirmDialog');
+    }
+  }
+
+  function confirmApply() {
+    closeDialog('confirmDialog');
+    setCookie("goupi_apply", "1", 365);
+    markApplied();
+    showSnackbar();
+  }
+
+  if (applyBtn) {
+    if (isApplied()) markApplied();
+    applyBtn.addEventListener('click', function () {
+      if (!applyBtn.disabled) openDialog('confirmDialog');
+    });
+  }
+
+  applyCtas.forEach(function (btn) {
+    btn.addEventListener('click', triggerApply);
+  });
+
+  /* ---------- delegated interactions ---------- */
+  document.addEventListener('click', function (event) {
+    if (menuOpen && !event.target.closest('.top-app-bar')) {
+      setMenu(false);
+    }
+
+    var opener = event.target.closest('[data-open-dialog]');
+    if (opener) {
+      event.preventDefault();
+      openDialog(opener.getAttribute('data-open-dialog'));
+      return;
+    }
+
+    if (event.target.closest('[data-confirm-apply]')) {
+      event.preventDefault();
+      confirmApply();
+      return;
+    }
+
+    var closer = event.target.closest('[data-close-dialog]');
+    if (closer) {
+      event.preventDefault();
+      var overlay = closer.closest('.md-dialog-overlay');
+      if (overlay) closeDialog(overlay.id);
+      return;
+    }
+
+    if (event.target.classList.contains('md-dialog-overlay')) {
+      closeDialog(event.target.id);
+      return;
+    }
+
+    if (event.target.closest('[data-snackbar-close]')) {
+      hideSnackbar();
+    }
+  });
+
+  /* ---------- keyboard ---------- */
+  document.addEventListener('keydown', function (event) {
+    if (event.key === 'Enter' || event.key === ' ' || event.key === 'Spacebar') {
+      var link = event.target.closest('.agreement-link[data-open-dialog]');
+      if (link && event.target === link) {
+        event.preventDefault();
+        openDialog(link.getAttribute('data-open-dialog'));
+        return;
+      }
+    }
+
+    if (event.key === 'Escape') {
+      if (menuOpen) setMenu(false);
+      var openOverlays = document.querySelectorAll('.md-dialog-overlay.show');
+      Array.prototype.forEach.call(openOverlays, function (overlay) { closeDialog(overlay.id); });
+      hideSnackbar();
+      return;
+    }
+
+    if (event.key === 'Tab') {
+      var visibleOverlay = document.querySelector('.md-dialog-overlay.show');
+      if (!visibleOverlay) return;
+      var focusables = visibleOverlay.querySelectorAll(
+        'button:not([disabled]), a[href], input, select, textarea, [tabindex]:not([tabindex="-1"])'
+      );
+      if (!focusables.length) return;
+      var first = focusables[0];
+      var last = focusables[focusables.length - 1];
+      if (event.shiftKey && document.activeElement === first) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        first.focus();
+      }
+    }
+  });
+})();
+</script>
+
+<script>
+/* Christmas season: 12/25 00:00 – 12/31 23:59 local time; preview with ?xmas=1 */
+(function () {
+  'use strict';
+  var now = new Date();
+  var inSeason = now.getMonth() === 11 && now.getDate() >= 25 && now.getDate() <= 31;
+  var forced = /(?:^|[?&])xmas=1(?:&|$)/.test(window.location.search);
+  if (!inSeason && !forced) return;
+
+  document.documentElement.classList.add('xmas');
+
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  if (!window.requestAnimationFrame) return;
+
+  var canvas = document.createElement('canvas');
+  canvas.id = 'xmasSnow';
+  canvas.setAttribute('aria-hidden', 'true');
+  document.body.appendChild(canvas);
+
+  var ctx = canvas.getContext('2d');
+  var flakes = [];
+  var raf = null;
+
+  function resize() {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+    var count = Math.min(110, Math.max(36, Math.round(window.innerWidth / 13)));
+    flakes = [];
+    for (var i = 0; i < count; i++) {
+      flakes.push({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        r: 0.8 + Math.random() * 2.1,
+        s: 0.25 + Math.random() * 1.05,
+        a: Math.random() * Math.PI * 2,
+        o: 0.3 + Math.random() * 0.5
+      });
+    }
+  }
+
+  function tick() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    for (var i = 0; i < flakes.length; i++) {
+      var f = flakes[i];
+      f.y += f.s;
+      f.a += 0.008;
+      f.x += Math.sin(f.a) * 0.45;
+      if (f.y > canvas.height + 4) {
+        f.y = -4;
+        f.x = Math.random() * canvas.width;
+      }
+      if (f.x < -4) f.x = canvas.width + 4;
+      if (f.x > canvas.width + 4) f.x = -4;
+      ctx.beginPath();
+      ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+      ctx.fillStyle = 'rgba(255,255,255,' + f.o + ')';
+      ctx.fill();
+    }
+    raf = window.requestAnimationFrame(tick);
+  }
+
+  window.addEventListener('resize', resize);
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) {
+      if (raf) window.cancelAnimationFrame(raf);
+      raf = null;
+    } else if (!raf) {
+      tick();
+    }
+  });
+
+  resize();
+  tick();
+})();
+</script>
+
+</body>
+</html>
